@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=<device-width>, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    form {
+        border: 3px solid;
+        width: 600px;
+        height: 450px;
+        border-radius: 5px;
+        color: brown;
+    }
+
+    .box {
+        width: 210px;
+    }
+
+    .box2 {
+        width: 120px;
+    }
+
+    .box3 {
+        width: 195px;
+    }
+
+</style>
+
+<body>
+    <center>
+        <img src="Gurukul_init.gif" alt="Gurukul logo" width="100" height="100">
+        <hr style="color:brown">
+        <h2>Admission Form </h2>
+        <Form>
+            <br>
+
+            <label>First Name <input class="box" type="text"></label>
+            <label>Last Name <input class="box" type="text"></label>
+            <br>
+            <br>
+            <label>Mother Name <input class="box3" type="text"></label>
+            <label>Father Name <input class="box3" type="text"></label>
+            <br>
+            <br>
+            <label>Age <input type="number" min="0" max="100" class="box2"></label>
+            <label>DoB <input class="box" type="date"></label>
+            <label name:"Gender">Gender
+                <select class="box2">
+                    <option>Male</option>
+                    <option>Female</option>
+                </select></label>
+            <br>
+            <br>
+            <label>Mobile No. <input type="number" minlength="10" maxlength="10" class="box3"></label>
+            <label>Email Address <input type="email" class="box3"></label>
+            <br>
+            <br>
+            <label>Address <input type="text" style="width: 520px;"></label>
+            <br>
+            <br>
+            <label>City
+                <select class="box2">
+                    <option>Mathura</option>
+                    <option>Gwalior</option>
+                    <option>Bangalore</option>
+                </select></label>
+            <label>State
+                <select class="box2">
+                    <option>Uttar Pradesh</option>
+                    <option>Karnataka</option>
+                    <option>Madhya Pradesh</option>
+                </select></label>
+            <label>Pin Code <input type="number" minlength="6" maxlength="6" class="box3"></label>
+            <br>
+            <br>
+            <label>Is this your child joined school in past?<label><input type="radio"></label></label>
+            <br>
+            <br>
+            <textarea>Why you want to join Gurukul?</textarea>
+            <br>
+            <br>
+            <button>submit</button>
+        </Form>
+    </center>
+</body>
+
+</html>
